@@ -1,0 +1,50 @@
+[
+    {
+        "merged": "com.foxconn.runnervr.launcher-merged_res-35:/mipmap-mdpi_app_icon.png.flat",
+        "source": "com.foxconn.runnervr.launcher-main-37:/mipmap-mdpi/app_icon.png"
+    },
+    {
+        "merged": "com.foxconn.runnervr.launcher-merged_res-35:/mipmap-xxhdpi_app_icon.png.flat",
+        "source": "com.foxconn.runnervr.launcher-main-37:/mipmap-xxhdpi/app_icon.png"
+    },
+    {
+        "merged": "com.foxconn.runnervr.launcher-merged_res-35:/mipmap-xxxhdpi_app_icon_round.png.flat",
+        "source": "com.foxconn.runnervr.launcher-main-37:/mipmap-xxxhdpi/app_icon_round.png"
+    },
+    {
+        "merged": "com.foxconn.runnervr.launcher-merged_res-35:/mipmap-xhdpi_app_icon.png.flat",
+        "source": "com.foxconn.runnervr.launcher-main-37:/mipmap-xhdpi/app_icon.png"
+    },
+    {
+        "merged": "com.foxconn.runnervr.launcher-merged_res-35:/mipmap-xhdpi_app_icon_round.png.flat",
+        "source": "com.foxconn.runnervr.launcher-main-37:/mipmap-xhdpi/app_icon_round.png"
+    },
+    {
+        "merged": "com.foxconn.runnervr.launcher-merged_res-35:/mipmap-mdpi_app_icon_round.png.flat",
+        "source": "com.foxconn.runnervr.launcher-main-37:/mipmap-mdpi/app_icon_round.png"
+    },
+    {
+        "merged": "com.foxconn.runnervr.launcher-merged_res-35:/mipmap-xxxhdpi_app_icon.png.flat",
+        "source": "com.foxconn.runnervr.launcher-main-37:/mipmap-xxxhdpi/app_icon.png"
+    },
+    {
+        "merged": "com.foxconn.runnervr.launcher-merged_res-35:/mipmap-ldpi_app_icon.png.flat",
+        "source": "com.foxconn.runnervr.launcher-main-37:/mipmap-ldpi/app_icon.png"
+    },
+    {
+        "merged": "com.foxconn.runnervr.launcher-merged_res-35:/mipmap-hdpi_app_icon.png.flat",
+        "source": "com.foxconn.runnervr.launcher-main-37:/mipmap-hdpi/app_icon.png"
+    },
+    {
+        "merged": "com.foxconn.runnervr.launcher-merged_res-35:/mipmap-xxhdpi_app_icon_round.png.flat",
+        "source": "com.foxconn.runnervr.launcher-main-37:/mipmap-xxhdpi/app_icon_round.png"
+    },
+    {
+        "merged": "com.foxconn.runnervr.launcher-merged_res-35:/mipmap-hdpi_app_icon_round.png.flat",
+        "source": "com.foxconn.runnervr.launcher-main-37:/mipmap-hdpi/app_icon_round.png"
+    },
+    {
+        "merged": "com.foxconn.runnervr.launcher-merged_res-35:/mipmap-ldpi_app_icon_round.png.flat",
+        "source": "com.foxconn.runnervr.launcher-main-37:/mipmap-ldpi/app_icon_round.png"
+    }
+]

@@ -1,0 +1,311 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.foxconn.runnervr"
+4    android:installLocation="preferExternal"
+5    android:versionCode="13"
+6    android:versionName="1.0" >
+7
+8    <uses-sdk
+9        android:minSdkVersion="26"
+9-->E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\launcher\src\main\AndroidManifest.xml
+10        android:targetSdkVersion="35" />
+10-->E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\launcher\src\main\AndroidManifest.xml
+11
+12    <supports-screens
+12-->E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\launcher\src\main\AndroidManifest.xml:4:3-163
+13        android:anyDensity="true"
+13-->E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\launcher\src\main\AndroidManifest.xml:4:135-160
+14        android:largeScreens="true"
+14-->E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\launcher\src\main\AndroidManifest.xml:4:78-105
+15        android:normalScreens="true"
+15-->E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\launcher\src\main\AndroidManifest.xml:4:49-77
+16        android:smallScreens="true"
+16-->E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\launcher\src\main\AndroidManifest.xml:4:21-48
+17        android:xlargeScreens="true" />
+17-->E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\launcher\src\main\AndroidManifest.xml:4:106-134
+18
+19    <uses-permission android:name="android.permission.BLUETOOTH" />
+19-->[:unityLibrary] E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:8:5-68
+19-->[:unityLibrary] E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:8:22-65
+20    <uses-permission android:name="android.permission.BLUETOOTH_ADMIN" />
+20-->[:unityLibrary] E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:9:5-74
+20-->[:unityLibrary] E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:9:22-71
+21    <uses-permission
+21-->[:unityLibrary] E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:10:5-12:58
+22        android:name="android.permission.BLUETOOTH_SCAN"
+22-->[:unityLibrary] E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:11:9-57
+23        android:usesPermissionFlags="neverForLocation" />
+23-->[:unityLibrary] E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:12:9-55
+24    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT" />
+24-->[:unityLibrary] E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:13:5-76
+24-->[:unityLibrary] E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:13:22-73
+25    <uses-permission android:name="android.permission.INTERNET" />
+25-->[:unityLibrary] E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:14:5-67
+25-->[:unityLibrary] E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:14:22-64
+26
+27    <uses-feature
+27-->[:unityLibrary] E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:17:5-19:36
+28        android:name="android.hardware.touchscreen"
+28-->[:unityLibrary] E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:18:9-52
+29        android:required="false" />
+29-->[:unityLibrary] E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:19:9-33
+30    <uses-feature
+30-->[:unityLibrary] E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:20:5-22:36
+31        android:name="android.hardware.touchscreen.multitouch"
+31-->[:unityLibrary] E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:21:9-63
+32        android:required="false" />
+32-->[:unityLibrary] E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:22:9-33
+33    <uses-feature
+33-->[:unityLibrary] E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:23:5-25:36
+34        android:name="android.hardware.touchscreen.multitouch.distinct"
+34-->[:unityLibrary] E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:24:9-72
+35        android:required="false" />
+35-->[:unityLibrary] E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:25:9-33
+36    <!--
+37      #gles3 - glEsVersion is 0x00030000 for OpenGL ES 3.0 support. Change it to 0x00020000 if
+38      only OpenGL ES 2.0 support is needed.
+39    -->
+40    <uses-feature
+40-->[:GfxPluginCardboard:] C:\Users\Administrator\.gradle\caches\transforms-3\0d9132ba8b4293fd8185a32a953e9dab\transformed\jetified-GfxPluginCardboard\AndroidManifest.xml:11:5-13:35
+41        android:glEsVersion="0x00030000"
+41-->[:GfxPluginCardboard:] C:\Users\Administrator\.gradle\caches\transforms-3\0d9132ba8b4293fd8185a32a953e9dab\transformed\jetified-GfxPluginCardboard\AndroidManifest.xml:12:9-41
+42        android:required="true" />
+42-->[:GfxPluginCardboard:] C:\Users\Administrator\.gradle\caches\transforms-3\0d9132ba8b4293fd8185a32a953e9dab\transformed\jetified-GfxPluginCardboard\AndroidManifest.xml:13:9-32
+43
+44    <uses-permission android:name="android.permission.CAMERA" />
+44-->[:GfxPluginCardboard:] C:\Users\Administrator\.gradle\caches\transforms-3\0d9132ba8b4293fd8185a32a953e9dab\transformed\jetified-GfxPluginCardboard\AndroidManifest.xml:15:5-65
+44-->[:GfxPluginCardboard:] C:\Users\Administrator\.gradle\caches\transforms-3\0d9132ba8b4293fd8185a32a953e9dab\transformed\jetified-GfxPluginCardboard\AndroidManifest.xml:15:22-62
+45    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+45-->[:GfxPluginCardboard:] C:\Users\Administrator\.gradle\caches\transforms-3\0d9132ba8b4293fd8185a32a953e9dab\transformed\jetified-GfxPluginCardboard\AndroidManifest.xml:16:5-81
+45-->[:GfxPluginCardboard:] C:\Users\Administrator\.gradle\caches\transforms-3\0d9132ba8b4293fd8185a32a953e9dab\transformed\jetified-GfxPluginCardboard\AndroidManifest.xml:16:22-78
+46    <uses-permission android:name="android.permission.NFC" />
+46-->[:GfxPluginCardboard:] C:\Users\Administrator\.gradle\caches\transforms-3\0d9132ba8b4293fd8185a32a953e9dab\transformed\jetified-GfxPluginCardboard\AndroidManifest.xml:18:5-62
+46-->[:GfxPluginCardboard:] C:\Users\Administrator\.gradle\caches\transforms-3\0d9132ba8b4293fd8185a32a953e9dab\transformed\jetified-GfxPluginCardboard\AndroidManifest.xml:18:22-59
+47    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+48
+49    <permission
+49-->[androidx.core:core:1.13.0] C:\Users\Administrator\.gradle\caches\transforms-3\e0d6c11f5ce4b4ae980ba70c69e15286\transformed\core-1.13.0\AndroidManifest.xml:22:5-24:47
+50        android:name="com.foxconn.runnervr.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+50-->[androidx.core:core:1.13.0] C:\Users\Administrator\.gradle\caches\transforms-3\e0d6c11f5ce4b4ae980ba70c69e15286\transformed\core-1.13.0\AndroidManifest.xml:23:9-81
+51        android:protectionLevel="signature" />
+51-->[androidx.core:core:1.13.0] C:\Users\Administrator\.gradle\caches\transforms-3\e0d6c11f5ce4b4ae980ba70c69e15286\transformed\core-1.13.0\AndroidManifest.xml:24:9-44
+52
+53    <uses-permission android:name="com.foxconn.runnervr.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+53-->[androidx.core:core:1.13.0] C:\Users\Administrator\.gradle\caches\transforms-3\e0d6c11f5ce4b4ae980ba70c69e15286\transformed\core-1.13.0\AndroidManifest.xml:26:5-97
+53-->[androidx.core:core:1.13.0] C:\Users\Administrator\.gradle\caches\transforms-3\e0d6c11f5ce4b4ae980ba70c69e15286\transformed\core-1.13.0\AndroidManifest.xml:26:22-94
+54
+55    <application
+55-->E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\launcher\src\main\AndroidManifest.xml:3:3-83
+56        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+56-->[androidx.core:core:1.13.0] C:\Users\Administrator\.gradle\caches\transforms-3\e0d6c11f5ce4b4ae980ba70c69e15286\transformed\core-1.13.0\AndroidManifest.xml:28:18-86
+57        android:debuggable="true"
+58        android:enableOnBackInvokedCallback="true"
+58-->[:unityLibrary] E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:28:9-51
+59        android:extractNativeLibs="true"
+59-->[:unityLibrary] E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:29:9-41
+60        android:icon="@mipmap/app_icon"
+60-->E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\launcher\src\main\AndroidManifest.xml:3:49-80
+61        android:label="@string/app_name" >
+61-->E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\launcher\src\main\AndroidManifest.xml:3:16-48
+62        <meta-data
+62-->[:unityLibrary] E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:30:9-32:33
+63            android:name="unity.splash-mode"
+63-->[:unityLibrary] E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:31:13-45
+64            android:value="0" />
+64-->[:unityLibrary] E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:32:13-30
+65        <meta-data
+65-->[:unityLibrary] E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:33:9-35:36
+66            android:name="unity.splash-enable"
+66-->[:unityLibrary] E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:34:13-47
+67            android:value="True" />
+67-->[:unityLibrary] E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:35:13-33
+68        <meta-data
+68-->[:unityLibrary] E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:36:9-38:36
+69            android:name="unity.launch-fullscreen"
+69-->[:unityLibrary] E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:37:13-51
+70            android:value="True" />
+70-->[:unityLibrary] E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:38:13-33
+71        <meta-data
+71-->[:unityLibrary] E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:39:9-41:36
+72            android:name="unity.render-outside-safearea"
+72-->[:unityLibrary] E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:40:13-57
+73            android:value="True" />
+73-->[:unityLibrary] E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:41:13-33
+74        <meta-data
+74-->[:unityLibrary] E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:42:9-44:50
+75            android:name="notch.config"
+75-->[:unityLibrary] E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:43:13-40
+76            android:value="portrait|landscape" />
+76-->[:unityLibrary] E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:44:13-47
+77        <meta-data
+77-->[:unityLibrary] E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:45:9-47:36
+78            android:name="unity.auto-report-fully-drawn"
+78-->[:unityLibrary] E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:46:13-57
+79            android:value="true" />
+79-->[:unityLibrary] E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:47:13-33
+80
+81        <activity
+81-->[:unityLibrary] E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:49:9-70:20
+82            android:name="com.unity3d.player.UnityPlayerActivity"
+82-->[:unityLibrary] E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:50:13-66
+83            android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|fontScale|layoutDirection|density"
+83-->[:unityLibrary] E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:51:13-194
+84            android:exported="true"
+84-->[:unityLibrary] E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:52:13-36
+85            android:hardwareAccelerated="false"
+85-->[:unityLibrary] E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:53:13-48
+86            android:launchMode="singleTask"
+86-->[:unityLibrary] E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:54:13-44
+87            android:resizeableActivity="false"
+87-->[:unityLibrary] E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:55:13-47
+88            android:screenOrientation="landscape"
+88-->[:unityLibrary] E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:56:13-50
+89            android:theme="@style/UnityThemeSelector" >
+89-->[:unityLibrary] E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:57:13-54
+90            <intent-filter>
+90-->[:unityLibrary] E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:58:13-62:29
+91                <category android:name="android.intent.category.LAUNCHER" />
+91-->[:unityLibrary] E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:59:17-77
+91-->[:unityLibrary] E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:59:27-74
+92
+93                <action android:name="android.intent.action.MAIN" />
+93-->[:unityLibrary] E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:61:17-69
+93-->[:unityLibrary] E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:61:25-66
+94            </intent-filter>
+95
+96            <meta-data
+96-->[:unityLibrary] E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:64:13-66:40
+97                android:name="unityplayer.UnityActivity"
+97-->[:unityLibrary] E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:65:17-57
+98                android:value="true" />
+98-->[:unityLibrary] E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:66:17-37
+99            <meta-data
+99-->[:unityLibrary] E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:67:13-69:40
+100                android:name="notch_support"
+100-->[:unityLibrary] E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:68:17-45
+101                android:value="true" />
+101-->[:unityLibrary] E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:69:17-37
+102        </activity>
+103        <activity
+103-->[:GfxPluginCardboard:] C:\Users\Administrator\.gradle\caches\transforms-3\0d9132ba8b4293fd8185a32a953e9dab\transformed\jetified-GfxPluginCardboard\AndroidManifest.xml:21:9-25:66
+104            android:name="com.google.cardboard.sdk.QrCodeCaptureActivity"
+104-->[:GfxPluginCardboard:] C:\Users\Administrator\.gradle\caches\transforms-3\0d9132ba8b4293fd8185a32a953e9dab\transformed\jetified-GfxPluginCardboard\AndroidManifest.xml:22:13-74
+105            android:exported="false"
+105-->[:GfxPluginCardboard:] C:\Users\Administrator\.gradle\caches\transforms-3\0d9132ba8b4293fd8185a32a953e9dab\transformed\jetified-GfxPluginCardboard\AndroidManifest.xml:23:13-37
+106            android:label="@string/title_activity_qr_code_capture"
+106-->[:GfxPluginCardboard:] C:\Users\Administrator\.gradle\caches\transforms-3\0d9132ba8b4293fd8185a32a953e9dab\transformed\jetified-GfxPluginCardboard\AndroidManifest.xml:24:13-67
+107            android:theme="@style/Theme.AppCompat.NoActionBar" />
+107-->[:GfxPluginCardboard:] C:\Users\Administrator\.gradle\caches\transforms-3\0d9132ba8b4293fd8185a32a953e9dab\transformed\jetified-GfxPluginCardboard\AndroidManifest.xml:25:13-63
+108        <!--
+109          Activity whose sole purpose is to update Cardboard device params when a Cardboard V1
+110          NFC tag is detected.
+111        -->
+112        <activity
+112-->[:GfxPluginCardboard:] C:\Users\Administrator\.gradle\caches\transforms-3\0d9132ba8b4293fd8185a32a953e9dab\transformed\jetified-GfxPluginCardboard\AndroidManifest.xml:31:9-44:20
+113            android:name="com.google.cardboard.sdk.HeadsetDetectionActivity"
+113-->[:GfxPluginCardboard:] C:\Users\Administrator\.gradle\caches\transforms-3\0d9132ba8b4293fd8185a32a953e9dab\transformed\jetified-GfxPluginCardboard\AndroidManifest.xml:32:13-77
+114            android:exported="true"
+114-->[:GfxPluginCardboard:] C:\Users\Administrator\.gradle\caches\transforms-3\0d9132ba8b4293fd8185a32a953e9dab\transformed\jetified-GfxPluginCardboard\AndroidManifest.xml:33:13-36
+115            android:label="@string/headset_detection_activity_title" >
+115-->[:GfxPluginCardboard:] C:\Users\Administrator\.gradle\caches\transforms-3\0d9132ba8b4293fd8185a32a953e9dab\transformed\jetified-GfxPluginCardboard\AndroidManifest.xml:34:13-69
+116
+117            <!-- Handles the Cardboard V1 NFC tag released at Google I/O 2014. -->
+118            <intent-filter>
+118-->[:GfxPluginCardboard:] C:\Users\Administrator\.gradle\caches\transforms-3\0d9132ba8b4293fd8185a32a953e9dab\transformed\jetified-GfxPluginCardboard\AndroidManifest.xml:37:13-43:29
+119                <action android:name="android.nfc.action.NDEF_DISCOVERED" />
+119-->[:GfxPluginCardboard:] C:\Users\Administrator\.gradle\caches\transforms-3\0d9132ba8b4293fd8185a32a953e9dab\transformed\jetified-GfxPluginCardboard\AndroidManifest.xml:38:17-77
+119-->[:GfxPluginCardboard:] C:\Users\Administrator\.gradle\caches\transforms-3\0d9132ba8b4293fd8185a32a953e9dab\transformed\jetified-GfxPluginCardboard\AndroidManifest.xml:38:25-74
+120
+121                <category android:name="android.intent.category.DEFAULT" />
+121-->[:GfxPluginCardboard:] C:\Users\Administrator\.gradle\caches\transforms-3\0d9132ba8b4293fd8185a32a953e9dab\transformed\jetified-GfxPluginCardboard\AndroidManifest.xml:40:17-76
+121-->[:GfxPluginCardboard:] C:\Users\Administrator\.gradle\caches\transforms-3\0d9132ba8b4293fd8185a32a953e9dab\transformed\jetified-GfxPluginCardboard\AndroidManifest.xml:40:27-73
+122
+123                <data android:scheme="cardboard" />
+123-->[:GfxPluginCardboard:] C:\Users\Administrator\.gradle\caches\transforms-3\0d9132ba8b4293fd8185a32a953e9dab\transformed\jetified-GfxPluginCardboard\AndroidManifest.xml:42:17-52
+123-->[:GfxPluginCardboard:] C:\Users\Administrator\.gradle\caches\transforms-3\0d9132ba8b4293fd8185a32a953e9dab\transformed\jetified-GfxPluginCardboard\AndroidManifest.xml:42:23-49
+124            </intent-filter>
+125        </activity>
+126        <activity
+126-->[com.google.android.gms:play-services-base:17.4.0] C:\Users\Administrator\.gradle\caches\transforms-3\d17d02f5366156714d3cc668f98acb3c\transformed\jetified-play-services-base-17.4.0\AndroidManifest.xml:23:9-26:75
+127            android:name="com.google.android.gms.common.api.GoogleApiActivity"
+127-->[com.google.android.gms:play-services-base:17.4.0] C:\Users\Administrator\.gradle\caches\transforms-3\d17d02f5366156714d3cc668f98acb3c\transformed\jetified-play-services-base-17.4.0\AndroidManifest.xml:24:13-79
+128            android:exported="false"
+128-->[com.google.android.gms:play-services-base:17.4.0] C:\Users\Administrator\.gradle\caches\transforms-3\d17d02f5366156714d3cc668f98acb3c\transformed\jetified-play-services-base-17.4.0\AndroidManifest.xml:25:13-37
+129            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+129-->[com.google.android.gms:play-services-base:17.4.0] C:\Users\Administrator\.gradle\caches\transforms-3\d17d02f5366156714d3cc668f98acb3c\transformed\jetified-play-services-base-17.4.0\AndroidManifest.xml:26:13-72
+130
+131        <meta-data
+131-->[com.google.android.gms:play-services-basement:17.4.0] C:\Users\Administrator\.gradle\caches\transforms-3\029c518da2676d2da1e192a53738e24a\transformed\jetified-play-services-basement-17.4.0\AndroidManifest.xml:23:9-25:69
+132            android:name="com.google.android.gms.version"
+132-->[com.google.android.gms:play-services-basement:17.4.0] C:\Users\Administrator\.gradle\caches\transforms-3\029c518da2676d2da1e192a53738e24a\transformed\jetified-play-services-basement-17.4.0\AndroidManifest.xml:24:13-58
+133            android:value="@integer/google_play_services_version" />
+133-->[com.google.android.gms:play-services-basement:17.4.0] C:\Users\Administrator\.gradle\caches\transforms-3\029c518da2676d2da1e192a53738e24a\transformed\jetified-play-services-basement-17.4.0\AndroidManifest.xml:25:13-66
+134
+135        <provider
+135-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Administrator\.gradle\caches\transforms-3\f8c9f96e058eeab992770628d0528359\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+136            android:name="androidx.startup.InitializationProvider"
+136-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Administrator\.gradle\caches\transforms-3\f8c9f96e058eeab992770628d0528359\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:25:13-67
+137            android:authorities="com.foxconn.runnervr.androidx-startup"
+137-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Administrator\.gradle\caches\transforms-3\f8c9f96e058eeab992770628d0528359\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:26:13-68
+138            android:exported="false" >
+138-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Administrator\.gradle\caches\transforms-3\f8c9f96e058eeab992770628d0528359\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:27:13-37
+139            <meta-data
+139-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Administrator\.gradle\caches\transforms-3\f8c9f96e058eeab992770628d0528359\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+140                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+140-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Administrator\.gradle\caches\transforms-3\f8c9f96e058eeab992770628d0528359\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:30:17-75
+141                android:value="androidx.startup" />
+141-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Administrator\.gradle\caches\transforms-3\f8c9f96e058eeab992770628d0528359\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:31:17-49
+142            <meta-data
+142-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Administrator\.gradle\caches\transforms-3\2aeb456c57dbd4199185b2fb17594603\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:29:13-31:52
+143                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+143-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Administrator\.gradle\caches\transforms-3\2aeb456c57dbd4199185b2fb17594603\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:30:17-78
+144                android:value="androidx.startup" />
+144-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Administrator\.gradle\caches\transforms-3\2aeb456c57dbd4199185b2fb17594603\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:31:17-49
+145            <meta-data
+145-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Administrator\.gradle\caches\transforms-3\60e9f31c893fa9114f97e208ae94e67b\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:29:13-31:52
+146                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+146-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Administrator\.gradle\caches\transforms-3\60e9f31c893fa9114f97e208ae94e67b\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:30:17-85
+147                android:value="androidx.startup" />
+147-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Administrator\.gradle\caches\transforms-3\60e9f31c893fa9114f97e208ae94e67b\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:31:17-49
+148        </provider>
+149
+150        <receiver
+150-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Administrator\.gradle\caches\transforms-3\60e9f31c893fa9114f97e208ae94e67b\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:34:9-52:20
+151            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+151-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Administrator\.gradle\caches\transforms-3\60e9f31c893fa9114f97e208ae94e67b\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:35:13-76
+152            android:directBootAware="false"
+152-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Administrator\.gradle\caches\transforms-3\60e9f31c893fa9114f97e208ae94e67b\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:36:13-44
+153            android:enabled="true"
+153-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Administrator\.gradle\caches\transforms-3\60e9f31c893fa9114f97e208ae94e67b\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:37:13-35
+154            android:exported="true"
+154-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Administrator\.gradle\caches\transforms-3\60e9f31c893fa9114f97e208ae94e67b\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:38:13-36
+155            android:permission="android.permission.DUMP" >
+155-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Administrator\.gradle\caches\transforms-3\60e9f31c893fa9114f97e208ae94e67b\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:39:13-57
+156            <intent-filter>
+156-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Administrator\.gradle\caches\transforms-3\60e9f31c893fa9114f97e208ae94e67b\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:40:13-42:29
+157                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+157-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Administrator\.gradle\caches\transforms-3\60e9f31c893fa9114f97e208ae94e67b\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:41:17-91
+157-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Administrator\.gradle\caches\transforms-3\60e9f31c893fa9114f97e208ae94e67b\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:41:25-88
+158            </intent-filter>
+159            <intent-filter>
+159-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Administrator\.gradle\caches\transforms-3\60e9f31c893fa9114f97e208ae94e67b\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:43:13-45:29
+160                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+160-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Administrator\.gradle\caches\transforms-3\60e9f31c893fa9114f97e208ae94e67b\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:44:17-85
+160-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Administrator\.gradle\caches\transforms-3\60e9f31c893fa9114f97e208ae94e67b\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:44:25-82
+161            </intent-filter>
+162            <intent-filter>
+162-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Administrator\.gradle\caches\transforms-3\60e9f31c893fa9114f97e208ae94e67b\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:46:13-48:29
+163                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+163-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Administrator\.gradle\caches\transforms-3\60e9f31c893fa9114f97e208ae94e67b\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:47:17-88
+163-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Administrator\.gradle\caches\transforms-3\60e9f31c893fa9114f97e208ae94e67b\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:47:25-85
+164            </intent-filter>
+165            <intent-filter>
+165-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Administrator\.gradle\caches\transforms-3\60e9f31c893fa9114f97e208ae94e67b\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:49:13-51:29
+166                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+166-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Administrator\.gradle\caches\transforms-3\60e9f31c893fa9114f97e208ae94e67b\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:50:17-95
+166-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Administrator\.gradle\caches\transforms-3\60e9f31c893fa9114f97e208ae94e67b\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:50:25-92
+167            </intent-filter>
+168        </receiver>
+169    </application>
+170
+171</manifest>

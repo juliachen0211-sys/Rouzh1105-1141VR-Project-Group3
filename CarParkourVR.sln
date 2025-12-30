@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 11.00
+# Visual Studio 2010
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CardboardSamples", "CardboardSamples.csproj", "{77a81515-ddf6-6d87-9225-bca6846aa7cc}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assembly-CSharp-Editor", "Assembly-CSharp-Editor.csproj", "{3d5a1a9e-e483-1108-2f97-8dd44919e2b3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Google.XR.Cardboard", "Google.XR.Cardboard.csproj", "{09bca2ce-d863-0e76-34d5-fe2dacde7990}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assembly-CSharp", "Assembly-CSharp.csproj", "{9d9a70b9-cf89-16d3-26c0-0924a92add09}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Google.XR.Cardboard.Editor", "Google.XR.Cardboard.Editor.csproj", "{4a8eddca-6919-6d49-5d13-b543a2cd4907}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assembly-CSharp-firstpass", "Assembly-CSharp-firstpass.csproj", "{ad99ce0f-c606-6441-09b6-0e5716a886a5}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{77a81515-ddf6-6d87-9225-bca6846aa7cc}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{77a81515-ddf6-6d87-9225-bca6846aa7cc}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3d5a1a9e-e483-1108-2f97-8dd44919e2b3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3d5a1a9e-e483-1108-2f97-8dd44919e2b3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{09bca2ce-d863-0e76-34d5-fe2dacde7990}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{09bca2ce-d863-0e76-34d5-fe2dacde7990}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9d9a70b9-cf89-16d3-26c0-0924a92add09}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9d9a70b9-cf89-16d3-26c0-0924a92add09}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4a8eddca-6919-6d49-5d13-b543a2cd4907}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4a8eddca-6919-6d49-5d13-b543a2cd4907}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{ad99ce0f-c606-6441-09b6-0e5716a886a5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{ad99ce0f-c606-6441-09b6-0e5716a886a5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

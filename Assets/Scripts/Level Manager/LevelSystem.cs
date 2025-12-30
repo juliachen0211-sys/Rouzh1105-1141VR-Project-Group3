@@ -1,0 +1,34 @@
+using UnityEngine;
+
+[System.Serializable]
+public class LevelSystem : MonoBehaviour
+{
+    [SerializeField] public GameObject TemplateLevelPrefab;
+    [SerializeField] public Transform RootCanvasLevelsParent;
+
+    void Start()
+    {
+        if (LevelSystemManager.Instance)
+        {
+            if (LevelSystemManager.Instance.LevelSystenData.Count > 0)
+            {
+                for (int i = 0; i < LevelSystemManager.Instance.LevelSystenData.Count; i++)
+                {
+                    GameObject LevelObj = Instantiate(TemplateLevelPrefab, RootCanvasLevelsParent, false);
+
+                    LevelObject prefabData = LevelObj.GetComponent<LevelObject>();
+                    prefabData.SetupLevelObject(LevelSystemManager.Instance.LevelSystenData[i].IDLevel, LevelSystemManager.Instance.LevelSystenData[i].LevelRating, LevelSystemManager.Instance.LevelSystenData[i].LevelLocked);
+                }
+            }
+        }
+        else {
+
+            Debug.Log("Error Reading Level System");
+        }
+    }
+    public void CloseWindows()
+    {
+        EventSystem.Trigger(EventNames.CloseLevelSystem, null);
+
+    }
+}

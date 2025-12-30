@@ -1,0 +1,137 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    xmlns:tools="http://schemas.android.com/tools"
+4    package="com.unity3d.player" >
+5
+6    <uses-sdk android:minSdkVersion="26" />
+6-->E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\AndroidManifest.xml
+7
+8    <uses-permission android:name="android.permission.BLUETOOTH" />
+8-->E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\AndroidManifest.xml:3:3-66
+8-->E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\AndroidManifest.xml:3:20-63
+9    <uses-permission android:name="android.permission.BLUETOOTH_ADMIN" />
+9-->E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\AndroidManifest.xml:4:3-72
+9-->E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\AndroidManifest.xml:4:20-69
+10    <uses-permission
+10-->E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\AndroidManifest.xml:5:3-118
+11        android:name="android.permission.BLUETOOTH_SCAN"
+11-->E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\AndroidManifest.xml:5:20-68
+12        android:usesPermissionFlags="neverForLocation" />
+12-->E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\AndroidManifest.xml:5:69-115
+13    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT" />
+13-->E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\AndroidManifest.xml:6:3-74
+13-->E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\AndroidManifest.xml:6:20-71
+14    <uses-permission android:name="android.permission.INTERNET" />
+14-->E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\AndroidManifest.xml:7:3-65
+14-->E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\AndroidManifest.xml:7:20-62
+15
+16    <uses-feature android:glEsVersion="0x00020000" />
+16-->E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\AndroidManifest.xml:8:3-52
+16-->E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\AndroidManifest.xml:8:17-49
+17    <uses-feature
+17-->E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\AndroidManifest.xml:9:3-88
+18        android:name="android.hardware.touchscreen"
+18-->E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\AndroidManifest.xml:9:17-60
+19        android:required="false" />
+19-->E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\AndroidManifest.xml:9:61-85
+20    <uses-feature
+20-->E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\AndroidManifest.xml:10:3-99
+21        android:name="android.hardware.touchscreen.multitouch"
+21-->E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\AndroidManifest.xml:10:17-71
+22        android:required="false" />
+22-->E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\AndroidManifest.xml:10:72-96
+23    <uses-feature
+23-->E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\AndroidManifest.xml:11:3-108
+24        android:name="android.hardware.touchscreen.multitouch.distinct"
+24-->E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\AndroidManifest.xml:11:17-80
+25        android:required="false" />
+25-->E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\AndroidManifest.xml:11:81-105
+26
+27    <application
+27-->E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\AndroidManifest.xml:12:3-27:17
+28        android:enableOnBackInvokedCallback="true"
+28-->E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\AndroidManifest.xml:12:16-58
+29        android:extractNativeLibs="true" >
+29-->E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\AndroidManifest.xml:12:59-91
+30        <meta-data
+30-->E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\AndroidManifest.xml:13:5-69
+31            android:name="unity.splash-mode"
+31-->E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\AndroidManifest.xml:13:16-48
+32            android:value="0" />
+32-->E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\AndroidManifest.xml:13:49-66
+33        <meta-data
+33-->E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\AndroidManifest.xml:14:5-74
+34            android:name="unity.splash-enable"
+34-->E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\AndroidManifest.xml:14:16-50
+35            android:value="True" />
+35-->E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\AndroidManifest.xml:14:51-71
+36        <meta-data
+36-->E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\AndroidManifest.xml:15:5-78
+37            android:name="unity.launch-fullscreen"
+37-->E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\AndroidManifest.xml:15:16-54
+38            android:value="True" />
+38-->E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\AndroidManifest.xml:15:55-75
+39        <meta-data
+39-->E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\AndroidManifest.xml:16:5-84
+40            android:name="unity.render-outside-safearea"
+40-->E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\AndroidManifest.xml:16:16-60
+41            android:value="True" />
+41-->E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\AndroidManifest.xml:16:61-81
+42        <meta-data
+42-->E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\AndroidManifest.xml:17:5-81
+43            android:name="notch.config"
+43-->E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\AndroidManifest.xml:17:16-43
+44            android:value="portrait|landscape" />
+44-->E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\AndroidManifest.xml:17:44-78
+45        <meta-data
+45-->E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\AndroidManifest.xml:18:5-84
+46            android:name="unity.auto-report-fully-drawn"
+46-->E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\AndroidManifest.xml:18:16-60
+47            android:value="true" />
+47-->E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\AndroidManifest.xml:18:61-81
+48
+49        <activity
+49-->E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\AndroidManifest.xml:19:5-26:16
+50            android:name="com.unity3d.player.UnityPlayerActivity"
+50-->E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\AndroidManifest.xml:19:15-68
+51            android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|fontScale|layoutDirection|density"
+51-->E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\AndroidManifest.xml:19:181-362
+52            android:exported="true"
+52-->E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\AndroidManifest.xml:19:434-457
+53            android:hardwareAccelerated="false"
+53-->E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\AndroidManifest.xml:19:398-433
+54            android:launchMode="singleTask"
+54-->E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\AndroidManifest.xml:19:149-180
+55            android:resizeableActivity="false"
+55-->E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\AndroidManifest.xml:19:363-397
+56            android:screenOrientation="landscape"
+56-->E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\AndroidManifest.xml:19:111-148
+57            android:theme="@style/UnityThemeSelector" >
+57-->E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\AndroidManifest.xml:19:69-110
+58            <intent-filter>
+58-->E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\AndroidManifest.xml:20:7-23:23
+59                <category android:name="android.intent.category.LAUNCHER" />
+59-->E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\AndroidManifest.xml:21:9-69
+59-->E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\AndroidManifest.xml:21:19-66
+60
+61                <action android:name="android.intent.action.MAIN" />
+61-->E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\AndroidManifest.xml:22:9-61
+61-->E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\AndroidManifest.xml:22:17-58
+62            </intent-filter>
+63
+64            <meta-data
+64-->E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\AndroidManifest.xml:24:7-82
+65                android:name="unityplayer.UnityActivity"
+65-->E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\AndroidManifest.xml:24:18-58
+66                android:value="true" />
+66-->E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\AndroidManifest.xml:24:59-79
+67            <meta-data
+67-->E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\AndroidManifest.xml:25:7-70
+68                android:name="notch_support"
+68-->E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\AndroidManifest.xml:25:18-46
+69                android:value="true" />
+69-->E:\Project\CarParkourVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\AndroidManifest.xml:25:47-67
+70        </activity>
+71    </application>
+72
+73</manifest>
